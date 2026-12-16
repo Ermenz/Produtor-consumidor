@@ -51,7 +51,7 @@
             color: #333;
         }
 
-        .campo-codigo {
+       .campo-codigo {
             background: #ffffff;
             width: 100%;
             aspect-ratio: 1 / 1;
@@ -59,19 +59,23 @@
             border-radius: 12px;
             box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
         }
-
+        
         .campo-codigo textarea {
             width: 100%;
             height: 100%;
             border: none;
             outline: none;
-            resize: none;
+            resize: vertical;
             font-family: Consolas, monospace;
             font-size: 15px;
             color: #222;
             background: #f5f7fa;
             padding: 15px;
             border-radius: 8px;
+            overflow: auto;
+            white-space: pre;
+            overflow-wrap: normal;
+            box-sizing: border-box;
         }
 
         .titulo {
@@ -94,7 +98,9 @@
         </div>
 
         <div class="campo-codigo">
-            <textarea placeholder="import threading, time, random
+            <textarea placeholder="
+                
+                import threading, time, random
 
 
 class Buffer:
@@ -126,7 +132,8 @@ class Buffer:
             while len(self.buffer) == 0:
                 self.nao_vazio.wait()   #espera ter item
 
-            print(f"[Buffer ANTES] {self.buffer} (len={len(self.buffer)})")
+            print(f"[Buffer ANTES] {self.buffer} (len={len(self.buffer)})") 
+                
             item = self.buffer.pop(0) #retira primeiro item como seria numa fila (FIFO) thx apoly s2
 
             print(f'[Buffer DePOIS] Consumiu {item} no Buffer: {self.buffer}') #
