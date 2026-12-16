@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Área de Texto e Código</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
 
     <style>
         * {
@@ -51,34 +52,26 @@
             color: #333;
         }
 
-      
-        .campo-codigo {
-            background: #ffffff;
-            width: 100%;
-            min-height: 500px;
-            padding: 20px;
-            border-radius: 12px;
-            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
-        }
-        
-        .campo-codigo textarea {
-            width: 100%;
-            height: auto;
-            min-height: 500px;
-            border: none;
-            outline: none;
-            resize: none;
-            font-family: Consolas, monospace;
-            font-size: 15px;
-            line-height: 1.5;
-            color: #222;
-            background: #f5f7fa;
-            padding: 15px;
-            border-radius: 8px;
-            overflow: hidden;
-            white-space: pre;
-            box-sizing: border-box;
-        }
+      .campo-codigo {
+    background: #0d1117;
+    width: 100%;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.campo-codigo pre {
+    margin: 0;
+    border-radius: 8px;
+    font-size: 15px;
+    line-height: 1.6;
+    white-space: pre;
+    overflow-x: auto;
+}
+
+.campo-codigo code {
+    font-family: Consolas, monospace;
+}
         
 
 
@@ -103,7 +96,8 @@
 
   
           <div class="campo-codigo">
-            <textarea placeholder=""> import threading, time, random
+              <pre><code class="language-python">import threading, time, random
+
 
 
 class Buffer:
@@ -178,7 +172,7 @@ if __name__ == "__main__":
 
 
                 
-            </textarea>
+     </code></pre>
         </div>
 
     </main>
@@ -196,7 +190,8 @@ ajustarAltura();
 codigo.addEventListener('input', ajustarAltura);
 </script>
 
-    
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
 
     
 </body>
