@@ -184,5 +184,19 @@ if __name__ == "__main__":
 
     </main>
 
+
+const codigo = document.querySelector('.campo-codigo textarea');
+
+function ajustarAltura() {
+    codigo.style.height = 'auto';
+    codigo.style.height = codigo.scrollHeight + 'px';
+}
+
+ajustarAltura();
+
+codigo.addEventListener('input', ajustarAltura);
+
+
+    
 </body>
 </html>
