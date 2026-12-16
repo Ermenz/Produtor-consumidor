@@ -99,10 +99,9 @@
             <textarea placeholder="Digite seu texto aqui..."></textarea>
         </div>
 
-        <div class="campo-codigo">
-            <textarea placeholder="
-                
-                import threading, time, random
+  
+          <div class="campo-codigo">
+            <textarea placeholder=""> import threading, time, random
 
 
 class Buffer:
@@ -134,8 +133,7 @@ class Buffer:
             while len(self.buffer) == 0:
                 self.nao_vazio.wait()   #espera ter item
 
-            print(f"[Buffer ANTES] {self.buffer} (len={len(self.buffer)})") 
-                
+            print(f"[Buffer ANTES] {self.buffer} (len={len(self.buffer)})")
             item = self.buffer.pop(0) #retira primeiro item como seria numa fila (FIFO) thx apoly s2
 
             print(f'[Buffer DePOIS] Consumiu {item} no Buffer: {self.buffer}') #
@@ -169,7 +167,16 @@ if __name__ == "__main__":
     t2 = threading.Thread(target=consumidor, args=(buffer, 1))
 
     t1.start(); t2.start() 
-    t1.join();  t2.join()"></textarea>
+    t1.join();  t2.join()
+   
+
+
+
+
+
+
+                
+            </textarea>
         </div>
 
     </main>
